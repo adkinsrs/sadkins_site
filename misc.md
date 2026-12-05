@@ -44,6 +44,7 @@ For this page I am going to keep track of various things I am doing, in list for
 * Sept 15 - Final Fantasy XV Pocket Edition HD - Switch 2
 * Oct 12 - Chance's Lucky Escape - Playdate
 * Nov 22 - Demon Quest '85 - Playdate
+* Dec 5 - Big Walk - PC
 
 ### Books I have read
 
