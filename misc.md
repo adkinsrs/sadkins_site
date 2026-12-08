@@ -45,6 +45,7 @@ For this page I am going to keep track of various things I am doing, in list for
 * Oct 12 - Chance's Lucky Escape - Playdate
 * Nov 22 - Demon Quest '85 - Playdate
 * Dec 5 - Big Walk - PC
+* Dec 8 - 20 More, Somehow Even Smaller, Mazes - PC
 
 ### Books I have read
 
